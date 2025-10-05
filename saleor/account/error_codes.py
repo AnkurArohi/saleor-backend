@@ -36,8 +36,6 @@ class AccountErrorCode(Enum):
     CHANNEL_INACTIVE = "channel_inactive"
     MISSING_CHANNEL_SLUG = "missing_channel_slug"
     ACCOUNT_NOT_CONFIRMED = "account_not_confirmed"
-    LOGIN_ATTEMPT_DELAYED = "login_attempt_delayed"
-    UNKNOWN_IP_ADDRESS = "unknown_ip_address"
 
 
 class CustomerBulkUpdateErrorCode(Enum):
@@ -61,10 +59,3 @@ class PermissionGroupErrorCode(Enum):
     OUT_OF_SCOPE_PERMISSION = "out_of_scope_permission"
     OUT_OF_SCOPE_USER = "out_of_scope_user"
     OUT_OF_SCOPE_CHANNEL = "out_of_scope_channel"
-
-
-class SendConfirmationEmailErrorCode(Enum):
-    INVALID = "invalid"
-    ACCOUNT_CONFIRMED = "account_confirmed"
-    CONFIRMATION_ALREADY_REQUESTED = "confirmation_already_requested"
-    MISSING_CHANNEL_SLUG = "missing_channel_slug"
